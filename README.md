@@ -18,18 +18,18 @@
 </p>
 
 <p>
-<tt>Exploring networking, cloud infrastructure, software development and system design.</tt>
+<tt>Exploring networking, cloud infrastructure, software development, and system design.</tt>
 </p>
 
 <tt>┌─── 02 / PROJECTS</tt>
 
 <p>
-<tt><b>[01] Cloud Infrastructure</b></tt><br>
+<tt><b>[01] Cloud Infrastructure Design for SmartV</b></tt><br>
 <tt>→ <a href="Cloud_Infrastructure_SmartV.pdf">View Project PDF</a></tt>
 </p>
 
 <p>
-<tt><b>[02] Mobile Networking</b></tt><br>
+<tt><b>[02]Smart Network Spot Finder</b></tt><br>
 <tt>→ <a href="MobileNetworking_Project_2026.pdf">View Project PDF</a></tt>
 </p>
 
