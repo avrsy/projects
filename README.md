@@ -1,23 +1,48 @@
-# projects
 
-### 1. Cloud Infrastructure
-Cloud infrastructure project exploring cloud technologies and infrastructure concepts.
+<div align="center">
+<tt>┌──────────────────────────────────────────────┐</tt>
+<br>
+<tt><b>PROJECT</b></tt>
+<br>
+<tt><i>Academic work · Technical projects</i></tt>
+<br>
+<tt>└──────────────────────────────────────────────┘</tt>
+</div>
 
-[View Project Report](Cloud_Infrastructure_SmartV.pdf)
+<br>
 
-### 2. Mobile Networking
-A university project focused on mobile networking concepts and technologies.
+<tt>┌─── 01 / OVERVIEW</tt>
 
-[View Project Report](MobileNetworking_Project_2026.pdf)
+<p>
+<tt>A collection of projects completed throughout my years studying IT.</tt>
+</p>
 
-### 3. Plan Ahead – Scheduling Application
-A software development project centred around a scheduling application.
+<p>
+<tt>Exploring networking, cloud infrastructure, software development and system design.</tt>
+</p>
 
-[View Project Report](Plan_Ahead_Scheduling_App_Project.pdf)
+<tt>┌─── 02 / PROJECTS</tt>
 
-### 4. UniCMS – University Course Management System
-A university project involving the design and development of a course management system.
+<p>
+<tt><b>[01] Cloud Infrastructure</b></tt><br>
+<tt>→ <a href="Cloud_Infrastructure_SmartV.pdf">View Project PDF</a></tt>
+</p>
 
-[View Project Report](UniCMS_University_Course_Management_System.pdf)
+<p>
+<tt><b>[02] Mobile Networking</b></tt><br>
+<tt>→ <a href="MobileNetworking_Project_2026.pdf">View Project PDF</a></tt>
+</p>
 
+<p>
+<tt><b>[03] Plan Ahead — Scheduling Application</b></tt><br>
+<tt>→ <a href="Plan_Ahead_Scheduling_App_Project.pdf">View Project PDF</a></tt>
+</p>
 
+<p>
+<tt><b>[04] UniCMS — University Course Management System</b></tt><br>
+<tt>→ <a href="UniCMS_University_Course_Management_System.pdf">View Project PDF</a></tt>
+</p>
+
+<div align="right">
+<tt>└── END OF ARCHIVE.</tt>
+</div>
