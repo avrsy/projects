@@ -1,2 +1,2 @@
 # projects
-Projects throughout my careers.
+Projects throughout the years of learning IT.
