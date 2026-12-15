@@ -30,7 +30,7 @@
 
 <p>
 <tt><b>[02]Smart Network Spot Finder</b></tt><br>
-<tt>→ <a href="MobileNetworking_Project_2026.pdf">View Project PDF</a></tt>
+<tt>→ <a href="Plan_Ahead_Scheduling_App_Project.pdf">View Project PDF</a></tt>
 </p>
 
 <p>
